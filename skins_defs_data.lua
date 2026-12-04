@@ -93,6 +93,7 @@ TheInventory:AddRestrictedBuildFromLua( "armor_trunkvest_summer_quilted", "armor
 TheInventory:AddRestrictedBuildFromLua( "armor_trunkvest_winter_quilted", "armor_trunkvest_winter_quilted", false )
 TheInventory:AddRestrictedBuildFromLua( "armor_voidcloth_ribbon", "armor_voidcloth_ribbon", false )
 TheInventory:AddRestrictedBuildFromLua( "armor_voidcloth_spooky", "armor_voidcloth_spooky", false )
+TheInventory:AddRestrictedBuildFromLua( "armor_wood_advent", "armor_wood_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "armor_wood_fangedcollar", "armor_wood_fangedcollar", false )
 TheInventory:AddRestrictedBuildFromLua( "armor_wood_haramaki", "armor_wood_haramaki", false )
 TheInventory:AddRestrictedBuildFromLua( "armor_wood_lamellar", "armor_wood_lamellar", false )
@@ -107,6 +108,7 @@ TheInventory:AddRestrictedBuildFromLua( "axe_invisible", "axe_invisible", false 
 TheInventory:AddRestrictedBuildFromLua( "axe_northern", "axe_northern", false )
 TheInventory:AddRestrictedBuildFromLua( "axe_rose", "axe_rose", false )
 TheInventory:AddRestrictedBuildFromLua( "axe_victorian", "axe_victorian", false )
+TheInventory:AddRestrictedBuildFromLua( "backpack_advent", "backpack_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "backpack_babybeef", "backpack_babybeef", false )
 TheInventory:AddRestrictedBuildFromLua( "backpack_basic_blue_catcoon", "backpack_basic_blue_catcoon", false )
 TheInventory:AddRestrictedBuildFromLua( "backpack_basic_green_olive", "backpack_basic_green_olive", false )
@@ -807,9 +809,11 @@ TheInventory:AddRestrictedBuildFromLua( "book_sleep_magazine", "book_sleep_magaz
 TheInventory:AddRestrictedBuildFromLua( "book_temperature_romance", "book_temperature_romance", false )
 TheInventory:AddRestrictedBuildFromLua( "book_web_tallbird", "book_web_tallbird", false )
 TheInventory:AddRestrictedBuildFromLua( "bookstation_house", "bookstation_house", false )
+TheInventory:AddRestrictedBuildFromLua( "boomerang_advent", "boomerang_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "boomerang_bananarang", "boomerang_bananarang", false )
 TheInventory:AddRestrictedBuildFromLua( "boomerang_bandedwood", "boomerang_bandedwood", false )
 TheInventory:AddRestrictedBuildFromLua( "boomerang_tiger", "boomerang_tiger", false )
+TheInventory:AddRestrictedBuildFromLua( "beefalobrush_advent", "brush_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "bugnet_frog", "bugnet_frog", false )
 TheInventory:AddRestrictedBuildFromLua( "bugnet_garden", "bugnet_garden", false )
 TheInventory:AddRestrictedBuildFromLua( "bugnet_lavaproof", "bugnet_lavaproof", false )
@@ -832,6 +836,7 @@ TheInventory:AddRestrictedBuildFromLua( "bundle_vintage", "bundlewrap_vintage", 
 TheInventory:AddRestrictedBuildFromLua( "bushhat_cawnival", "bushhat_cawnival", false )
 TheInventory:AddRestrictedBuildFromLua( "bushhat_mystical", "bushhat_mystical", false )
 TheInventory:AddRestrictedBuildFromLua( "bushhat_swamp", "bushhat_swamp", false )
+TheInventory:AddRestrictedBuildFromLua( "campfire_advent", "campfire_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "campfire_cabin", "campfire_cabin", false )
 TheInventory:AddRestrictedBuildFromLua( "cane_ancient", "cane_ancient", false )
 TheInventory:AddRestrictedBuildFromLua( "cane_candycane", "cane_candycane", false )
@@ -840,6 +845,8 @@ TheInventory:AddRestrictedBuildFromLua( "cane_harlequin", "cane_harlequin", fals
 TheInventory:AddRestrictedBuildFromLua( "cane_rose", "cane_rose", false )
 TheInventory:AddRestrictedBuildFromLua( "cane_sharp", "cane_sharp", false )
 TheInventory:AddRestrictedBuildFromLua( "cane_victorian", "cane_victorian", false )
+TheInventory:AddRestrictedBuildFromLua( "cartographydesk_advent", "cartographydesk_advent", false )
+TheInventory:AddRestrictedBuildFromLua( "catcoonhat_advent", "catcoonhat_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "catcoonhat_clown", "catcoonhat_clown", false )
 TheInventory:AddRestrictedBuildFromLua( "catcoonhat_trapper_rooster", "catcoonhat_trapper_rooster", false )
 TheInventory:AddRestrictedBuildFromLua( "catcoonhat_trapperup_rooster", "catcoonhat_trapperup_rooster", false )
@@ -898,6 +905,7 @@ TheInventory:AddRestrictedBuildFromLua( "decor_lamp_hallowed", "decor_lamp_hallo
 TheInventory:AddRestrictedBuildFromLua( "decor_lamp_handmade", "decor_lamp_handmade", false )
 TheInventory:AddRestrictedBuildFromLua( "decor_lamp_rose", "decor_lamp_rose", false )
 TheInventory:AddRestrictedBuildFromLua( "decor_lamp_western", "decor_lamp_western", false )
+TheInventory:AddRestrictedBuildFromLua( "decor_phonograph_advent", "decor_phonograph_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "decor_phonograph_cawnival", "decor_phonograph_cawnival", false )
 TheInventory:AddRestrictedBuildFromLua( "decor_phonograph_fantasy", "decor_phonograph_fantasy", false )
 TheInventory:AddRestrictedBuildFromLua( "decor_phonograph_hallowed", "decor_phonograph_hallowed", false )
@@ -1049,6 +1057,7 @@ TheInventory:AddRestrictedBuildFromLua( "emote_slowclap", "emote_slowclap", fals
 TheInventory:AddRestrictedBuildFromLua( "emote_swoon", "emote_swoon", false )
 TheInventory:AddRestrictedBuildFromLua( "emote_tiphat", "emote_tiphat", false )
 TheInventory:AddRestrictedBuildFromLua( "emote_yawn", "emote_yawn", false )
+TheInventory:AddRestrictedBuildFromLua( "endtable_advent", "endtable_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "endtable_carpet", "endtable_carpet", false )
 TheInventory:AddRestrictedBuildFromLua( "endtable_cawnival", "endtable_cawnival", false )
 TheInventory:AddRestrictedBuildFromLua( "endtable_cawnival", "endtable_cawnival_alt", false )
@@ -1301,6 +1310,8 @@ TheInventory:AddRestrictedBuildFromLua( "fence_gate_shell", "fencegate_shell_ite
 TheInventory:AddRestrictedBuildFromLua( "fence_gate_victorianblack", "fencegate_victorianblack_item", false )
 TheInventory:AddRestrictedBuildFromLua( "fence_gate_victorianbrass", "fencegate_victorianbrass_item", false )
 TheInventory:AddRestrictedBuildFromLua( "fence_gate_victorianbronze", "fencegate_victorianbronze_item", false )
+TheInventory:AddRestrictedBuildFromLua( "firepit_advent", "firepit_advent", false )
+TheInventory:AddRestrictedBuildFromLua( "firepit_baker", "firepit_baker", false )
 TheInventory:AddRestrictedBuildFromLua( "firepit_chess", "firepit_chess", false )
 TheInventory:AddRestrictedBuildFromLua( "firepit_fanged", "firepit_fanged", false )
 TheInventory:AddRestrictedBuildFromLua( "firepit_fanged", "firepit_fangedp", false )
@@ -1357,13 +1368,18 @@ TheInventory:AddRestrictedBuildFromLua( "glomling_winter", "glomling_winter_buil
 TheInventory:AddRestrictedBuildFromLua( "glommer_fantasy", "glommer_fantasy", false )
 TheInventory:AddRestrictedBuildFromLua( "glommer_fantasy", "glommerflower_fantasy", false )
 TheInventory:AddRestrictedBuildFromLua( "goggleshat_fedora", "goggleshat_fedora", false )
+TheInventory:AddRestrictedBuildFromLua( "golden_farmhoe_advent", "golden_farmhoe_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "golden_farmhoe_garden", "golden_farmhoe_garden", false )
 TheInventory:AddRestrictedBuildFromLua( "golden_farmhoe_invisible", "golden_farmhoe_invisible", false )
+TheInventory:AddRestrictedBuildFromLua( "goldenaxe_advent", "goldenaxe_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenaxe_invisible", "goldenaxe_invisible", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenaxe_northern", "goldenaxe_northern", false )
+TheInventory:AddRestrictedBuildFromLua( "goldenpickaxe_advent", "goldenpickaxe_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenpickaxe_invisible", "goldenpickaxe_invisible", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenpickaxe_northern", "goldenpickaxe_northern", false )
+TheInventory:AddRestrictedBuildFromLua( "goldenpitchfork_advent", "goldenpitchfork_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenpitchfork_invisible", "goldenpitchfork_invisible", false )
+TheInventory:AddRestrictedBuildFromLua( "goldenshovel_advent", "goldenshovel_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenshovel_invisible", "goldenshovel_invisible", false )
 TheInventory:AddRestrictedBuildFromLua( "goldenshovel_northern", "goldenshovel_northern", false )
 TheInventory:AddRestrictedBuildFromLua( "gravestone_fantasy", "gravestone_fantasy", false )
@@ -1632,6 +1648,7 @@ TheInventory:AddRestrictedBuildFromLua( "hutch_fantasy", "hutch_fantasy", false 
 TheInventory:AddRestrictedBuildFromLua( "hutch_fantasy", "hutch_fishbowl_fantasy", false )
 TheInventory:AddRestrictedBuildFromLua( "hutch_swamp", "hutch_fishbowl_swamp", false )
 TheInventory:AddRestrictedBuildFromLua( "hutch_swamp", "hutch_swamp", false )
+TheInventory:AddRestrictedBuildFromLua( "icebox_advent", "icebox_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "icebox_coffin", "icebox_coffin", false )
 TheInventory:AddRestrictedBuildFromLua( "icebox_crystal", "icebox_crystal", false )
 TheInventory:AddRestrictedBuildFromLua( "icebox_kitchen", "icebox_kitchen", false )
@@ -2084,6 +2101,9 @@ TheInventory:AddRestrictedBuildFromLua( "minerhat_bonnet", "minerhat_bonnet", fa
 TheInventory:AddRestrictedBuildFromLua( "minerhat_cowboy", "minerhat_cowboy", false )
 TheInventory:AddRestrictedBuildFromLua( "minerhat_floppy", "minerhat_floppy", false )
 TheInventory:AddRestrictedBuildFromLua( "minerhat_western", "minerhat_western", false )
+TheInventory:AddRestrictedBuildFromLua( "minisign_advent", "minisign_advent", false )
+TheInventory:AddRestrictedBuildFromLua( "minisign_advent", "minisign_advent_drawn", false )
+TheInventory:AddRestrictedBuildFromLua( "minisign_advent", "minisign_advent_item", false )
 TheInventory:AddRestrictedBuildFromLua( "minisign_cawnival", "minisign_cawnival", false )
 TheInventory:AddRestrictedBuildFromLua( "minisign_cawnival", "minisign_cawnival_drawn", false )
 TheInventory:AddRestrictedBuildFromLua( "minisign_cawnival", "minisign_cawnival_item", false )
@@ -2711,6 +2731,7 @@ TheInventory:AddRestrictedBuildFromLua( "pickaxe_victorian", "pickaxe_victorian"
 TheInventory:AddRestrictedBuildFromLua( "piggyback_elephant", "piggyback_elephant", false )
 TheInventory:AddRestrictedBuildFromLua( "piggyback_nose", "piggyback_nose", false )
 TheInventory:AddRestrictedBuildFromLua( "piggyback_shadow", "piggyback_shadow", false )
+TheInventory:AddRestrictedBuildFromLua( "pighouse_advent", "pighouse_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "pighouse_cabin", "pighouse_cabin", false )
 TheInventory:AddRestrictedBuildFromLua( "pighouse_gothic", "pighouse_gothic", false )
 TheInventory:AddRestrictedBuildFromLua( "pighouse_hallowed", "pighouse_hallowed", false )
@@ -2887,6 +2908,9 @@ TheInventory:AddRestrictedBuildFromLua( "portable_spicer_silver", "portable_spic
 TheInventory:AddRestrictedBuildFromLua( "portable_spicer_silver", "portable_spicer_silver_item", false )
 TheInventory:AddRestrictedBuildFromLua( "portable_spicer_survivor", "portable_spicer_survivor", false )
 TheInventory:AddRestrictedBuildFromLua( "portable_spicer_survivor", "portable_spicer_survivor_item", false )
+TheInventory:AddRestrictedBuildFromLua( "pottedfern_advent", "pottedfern_advent", false )
+TheInventory:AddRestrictedBuildFromLua( "pottedfern_advent2", "pottedfern_advent2", false )
+TheInventory:AddRestrictedBuildFromLua( "pottedfern_advent3", "pottedfern_advent3", false )
 TheInventory:AddRestrictedBuildFromLua( "pottedfern_cotl", "pottedfern_cotl", false )
 TheInventory:AddRestrictedBuildFromLua( "pottedfern_cotl2", "pottedfern_cotl2", false )
 TheInventory:AddRestrictedBuildFromLua( "pottedfern_cotl3", "pottedfern_cotl3", false )
@@ -3179,6 +3203,7 @@ TheInventory:AddRestrictedBuildFromLua( "rainometer_swamp", "rainometer_swamp", 
 TheInventory:AddRestrictedBuildFromLua( "razor_barber", "razor_barber", false )
 TheInventory:AddRestrictedBuildFromLua( "razor_scissors", "razor_scissors", false )
 TheInventory:AddRestrictedBuildFromLua( "razor_straight", "razor_straight", false )
+TheInventory:AddRestrictedBuildFromLua( "record_advent", "record_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "record_creepyforest", "record_creepyforest", false )
 TheInventory:AddRestrictedBuildFromLua( "record_drstyle", "record_drstyle", false )
 TheInventory:AddRestrictedBuildFromLua( "record_efs", "record_efs", false )
@@ -3258,6 +3283,8 @@ TheInventory:AddRestrictedBuildFromLua( "ruinsrelic_chair_toilet", "ruinsrelic_c
 TheInventory:AddRestrictedBuildFromLua( "saddle_basic_western", "saddle_basic_western", false )
 TheInventory:AddRestrictedBuildFromLua( "saddle_basic_yotb", "saddle_basic_yotb", false )
 TheInventory:AddRestrictedBuildFromLua( "saddle_basic_yotb", "saddle_basic_yotbalt", false )
+TheInventory:AddRestrictedBuildFromLua( "saddle_race_advent", "saddle_race_advent", false )
+TheInventory:AddRestrictedBuildFromLua( "saddle_war_advent", "saddle_war_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "saltbox_kitchen", "saltbox_kitchen", false )
 TheInventory:AddRestrictedBuildFromLua( "saltbox_nautical", "saltbox_nautical", false )
 TheInventory:AddRestrictedBuildFromLua( "saltbox_shaker", "saltbox_shaker", false )
@@ -3333,6 +3360,7 @@ TheInventory:AddRestrictedBuildFromLua( "spicepack_porcelain", "spicepack_porcel
 TheInventory:AddRestrictedBuildFromLua( "spicepack_rustic", "spicepack_rustic", false )
 TheInventory:AddRestrictedBuildFromLua( "spicepack_silver", "spicepack_silver", false )
 TheInventory:AddRestrictedBuildFromLua( "spicepack_survivor", "spicepack_survivor", false )
+TheInventory:AddRestrictedBuildFromLua( "endtable_advent", "stagehand_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "endtable_carpet", "stagehand_carpet", false )
 TheInventory:AddRestrictedBuildFromLua( "endtable_cawnival", "stagehand_cawnival", false )
 TheInventory:AddRestrictedBuildFromLua( "endtable_cawnival", "stagehand_cawnival_alt", false )
@@ -3413,6 +3441,7 @@ TheInventory:AddRestrictedBuildFromLua( "tophat_spiked", "tophat_spiked", false 
 TheInventory:AddRestrictedBuildFromLua( "tophat_western", "tophat_western", false )
 TheInventory:AddRestrictedBuildFromLua( "tophat_witch_pyre", "tophat_witch_pyre", false )
 TheInventory:AddRestrictedBuildFromLua( "tophat_wizard", "tophat_wizard", false )
+TheInventory:AddRestrictedBuildFromLua( "torch_advent", "torch_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "torch_barber", "torch_barber", false )
 TheInventory:AddRestrictedBuildFromLua( "torch_carrat", "torch_carrat", false )
 TheInventory:AddRestrictedBuildFromLua( "torch_carrat", "torch_carrat_alt", false )
@@ -3548,6 +3577,7 @@ TheInventory:AddRestrictedBuildFromLua( "wall_stone_victorian", "wall_stone_vict
 TheInventory:AddRestrictedBuildFromLua( "wall_stone_victorian", "wall_stone_victorianitem", false )
 TheInventory:AddRestrictedBuildFromLua( "wall_wood_ornate", "wall_wood_ornate", false )
 TheInventory:AddRestrictedBuildFromLua( "wall_wood_ornate", "wall_wood_ornateitem", false )
+TheInventory:AddRestrictedBuildFromLua( "walrushat_advent", "walrushat_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "walrushat_blue", "walrushat_blue", false )
 TheInventory:AddRestrictedBuildFromLua( "walrushat_cawnival", "walrushat_cawnival", false )
 TheInventory:AddRestrictedBuildFromLua( "walrushat_ceremonial", "walrushat_ceremonial", false )
@@ -4000,6 +4030,7 @@ TheInventory:AddRestrictedBuildFromLua( "winonabattery_low_fancy", "winonabatter
 TheInventory:AddRestrictedBuildFromLua( "winonabattery_low_fancy", "winonabattery_low_item_fancy", false )
 TheInventory:AddRestrictedBuildFromLua( "winonabattery_low_spike", "winonabattery_low_item_spike", false )
 TheInventory:AddRestrictedBuildFromLua( "winonabattery_low_spike", "winonabattery_low_spike", false )
+TheInventory:AddRestrictedBuildFromLua( "winterhat_advent", "winterhat_advent", false )
 TheInventory:AddRestrictedBuildFromLua( "winterhat_bearger", "winterhat_bearger", false )
 TheInventory:AddRestrictedBuildFromLua( "winterhat_black_davys", "winterhat_black_davys", false )
 TheInventory:AddRestrictedBuildFromLua( "winterhat_fancy_puppy", "winterhat_fancy_puppy", false )
@@ -4832,6 +4863,8 @@ TheInventory:AddSkinLinkInput( "minerhat_bonnet", "strawhat_bonnet" )
 TheInventory:AddSkinLinkInput( "minerhat_cowboy", "strawhat_cowboy" )
 TheInventory:AddSkinLinkInput( "minerhat_floppy", "strawhat_floppy" )
 TheInventory:AddSkinLinkInput( "minerhat_western", "strawhat_western" )
+TheInventory:AddSkinLinkInput( "minisign_advent_drawn", "minisign_advent" )
+TheInventory:AddSkinLinkInput( "minisign_advent_item", "minisign_advent" )
 TheInventory:AddSkinLinkInput( "minisign_cawnival_drawn", "minisign_cawnival" )
 TheInventory:AddSkinLinkInput( "minisign_cawnival_item", "minisign_cawnival" )
 TheInventory:AddSkinLinkInput( "minisign_fantasy_drawn", "minisign_fantasy" )
@@ -4875,6 +4908,8 @@ TheInventory:AddSkinLinkInput( "portable_spicer_porcelain_item", "portable_spice
 TheInventory:AddSkinLinkInput( "portable_spicer_rustic_item", "portable_spicer_rustic" )
 TheInventory:AddSkinLinkInput( "portable_spicer_silver_item", "portable_spicer_silver" )
 TheInventory:AddSkinLinkInput( "portable_spicer_survivor_item", "portable_spicer_survivor" )
+TheInventory:AddSkinLinkInput( "pottedfern_advent2", "pottedfern_advent" )
+TheInventory:AddSkinLinkInput( "pottedfern_advent3", "pottedfern_advent" )
 TheInventory:AddSkinLinkInput( "pottedfern_cotl2", "pottedfern_cotl" )
 TheInventory:AddSkinLinkInput( "pottedfern_cotl3", "pottedfern_cotl" )
 TheInventory:AddSkinLinkInput( "pottedfern_rose2", "pottedfern_rose" )
@@ -4936,6 +4971,7 @@ TheInventory:AddSkinLinkInput( "spear_wathgrithr_lightning_lunar", "spear_wathgr
 TheInventory:AddSkinLinkInput( "spear_wathgrithr_lightning_northern", "spear_wathgrithr_northern" )
 TheInventory:AddSkinLinkInput( "spear_wathgrithr_lightning_valkyrie", "spear_wathgrithr_valkyrie" )
 TheInventory:AddSkinLinkInput( "spear_wathgrithr_lightning_wrestle", "spear_wathgrithr_wrestle" )
+TheInventory:AddSkinLinkInput( "stagehand_advent", "endtable_advent" )
 TheInventory:AddSkinLinkInput( "stagehand_carpet", "endtable_carpet" )
 TheInventory:AddSkinLinkInput( "stagehand_cawnival", "endtable_cawnival" )
 TheInventory:AddSkinLinkInput( "stagehand_cawnival_alt", "endtable_cawnival_alt" )
@@ -5313,7 +5349,7 @@ TheInventory:AddGenericKVKey( "wathgrithr_horn_played" )
 TheInventory:AddGenericKVKey( "dlcs_seen" )
 
 if TheInventory.AddScrapbook0Key == nil then
-    TheInventory:ValidateWithSignature( "67d58526820b86894504226b1b01cc21bb85db38bd9bc6090e258af5bbf81b20c24fb30cc2aeb0900b756a21f454613c9ad87ce448e540e721372827e8a64eda780ac4658e6737e5d785df194ea1bb8492affa00f13fb4a6deae7c5da1242bc6aaef923b4b7225e0083ed0fe27244ad38523bec5b027df2b9641748b995e7fdbac9ec886ddc92095b693590dba1c26dca65c5458079d77d47a949a08698f03b47712310ddd1e1a43e610882edc2830f36573ba1ba83e4b2446836e0b7b978e8975cbcd51f776dce1ac1b72c6b5a1f1ce7dfcbdfc5ed2914ed8655ad3899ded140890b5bf491078099eddbd609c08ea3a8f2c2771491db0f80373db19a21ba31cb10c32177aca5fa3a1a2de7030186c0e0f4f23bcd9738e5e409c4d8f1dc771ee7244debe514787a1716ebdb38dae30cef04290b5bd5642e9bbecde25717db074be983070c412499fa36316af41aa815f7a2e5a93f95056e0ef11178a0d3456c62ad691f37fcda67fe302c7f791b6db8efa45c3b3fe029a9d6d03de402442ed80a4bfb3c01b20bc3ae86b5c0840ba8afc5499c6464c337c369922bd7624f6f2c9e539760111437cc3bf8a33451e8fe506184e689fc628f98edc6da429d07d97f612651a95b1673c9a687b04ddf1d2971fe6b3b65176983cf8d7c275015f2121b3df56dad76080eea5d66bbf2c27ab96b4eadf7cf1247fba56ac68d74014b9cc57" )
+    TheInventory:ValidateWithSignature( "801ce3e6828b0a278dd4a233a39876bf14651f4c2f35cf5490ae977633e956158c03fb459358099d0d4d2ef437dda43c7ce44013079d6129b9c244e6573f0cee7cbace895e567fb593a765fd95f721738117bfd50024b7b066261398b05651a975c174f5e501aad5627a2c8b0db8dd364897fa4aecb59c3c1a39547079a39b22ce5f604542c94aeb5b23707a61443a9d30931ac6f5c6269c92cf03e9417181da39664688d170f795d48f8496563c9c6eedee114d14537a164d0cda85d499f09883c1499c531cc26303af29e8dbb2e19d3a500f9961967d103fb23d73bb8e54120c9b93dbc2c1ea8363ba57ff8f09d5d9419a996afda563a95c15054dc5e3922ce85160e1f6830d58eff87b3d120565f98e8fed0e6c4e7d5dc1d2bf8ef967163a535f9b3d3fe88116e1344f438dcd6261a4f1712654e64dc4a183b9468d94acaf90603d9783d5f6fdb04831cfe37ed0f6b7e6daca159a418bd41904f6b84f0fd78a2cb0736a425f919cf198fae4da7aefd66a4c69b67990b44d3da5e76cf04172941663d7eb8395bbc089acb9ffa0fab12c74a086f0750a49b17bd01e2429989c26ed0b8832e69c7e9ce082710c33d5d7b432fedc87175789a099442f45d7501a376d8a86a8bf4f4096022de72b09d59dffa1641a010f4bc9aed40cf0a5b1b1876e4005eb1f44878150f2c13b9e5ba1ff1358e3682df7262ee4d25bccf78ed5fa" )
 else -- Temporary protection guard for platforms missing the engine change 1.
 
 TheInventory:AddScrapbook5Key( "679F8765" ) -- abigail
@@ -5956,11 +5992,15 @@ TheInventory:AddScrapbook12Key( "F2EB5D8C" ) -- guacamole
 TheInventory:AddScrapbook4Key( "C7E99C14" ) -- guano
 TheInventory:AddScrapbook9Key( "761A1799" ) -- gunpowder
 TheInventory:AddScrapbook8Key( "2D82B678" ) -- halloween_ornament_1
+TheInventory:AddScrapbook8Key( "E9A2E7B8" ) -- halloween_ornament_10
 TheInventory:AddScrapbook9Key( "2D82B679" ) -- halloween_ornament_2
 TheInventory:AddScrapbook10Key( "2D82B67A" ) -- halloween_ornament_3
 TheInventory:AddScrapbook11Key( "2D82B67B" ) -- halloween_ornament_4
 TheInventory:AddScrapbook12Key( "2D82B67C" ) -- halloween_ornament_5
 TheInventory:AddScrapbook13Key( "2D82B67D" ) -- halloween_ornament_6
+TheInventory:AddScrapbook14Key( "2D82B67E" ) -- halloween_ornament_7
+TheInventory:AddScrapbook15Key( "2D82B67F" ) -- halloween_ornament_8
+TheInventory:AddScrapbook0Key( "2D82B680" ) -- halloween_ornament_9
 TheInventory:AddScrapbook10Key( "41857BEA" ) -- halloweencandy_1
 TheInventory:AddScrapbook6Key( "9BC37EC6" ) -- halloweencandy_10
 TheInventory:AddScrapbook7Key( "9BC37EC7" ) -- halloweencandy_11
@@ -6940,6 +6980,7 @@ TheInventory:AddScrapbook14Key( "2F85395E" ) -- turf_savanna
 TheInventory:AddScrapbook13Key( "526AD61D" ) -- turf_shellbeach
 TheInventory:AddScrapbook13Key( "7BB76C5D" ) -- turf_sinkhole
 TheInventory:AddScrapbook3Key( "59D5DD3" ) -- turf_underrock
+TheInventory:AddScrapbook15Key( "3C92FC1F" ) -- turf_vent
 TheInventory:AddScrapbook5Key( "265D1455" ) -- turf_woodfloor
 TheInventory:AddScrapbook13Key( "79720FDD" ) -- turfcraftingstation
 TheInventory:AddScrapbook0Key( "52C59920" ) -- turkeydinner
@@ -9901,9 +9942,35 @@ TheInventory:AddScrapbook12Key( "4374C56C" ) -- yellowstaff
 --TheInventory:AddItemIDPairing(2771, "pighouse_hallowed")
 --TheInventory:AddItemIDPairing(2772, "queen_torch_lotus")
 --TheInventory:AddItemIDPairing(2773, "wall_hay_hallowed")
+--TheInventory:AddItemIDPairing(2774, "firepit_baker")
+--TheInventory:AddItemIDPairing(2775, "armor_wood_advent")
+--TheInventory:AddItemIDPairing(2776, "backpack_advent")
+--TheInventory:AddItemIDPairing(2777, "boomerang_advent")
+--TheInventory:AddItemIDPairing(2778, "brush_advent")
+--TheInventory:AddItemIDPairing(2779, "campfire_advent")
+--TheInventory:AddItemIDPairing(2780, "cartographydesk_advent")
+--TheInventory:AddItemIDPairing(2781, "catcoonhat_advent")
+--TheInventory:AddItemIDPairing(2782, "decor_phonograph_advent")
+--TheInventory:AddItemIDPairing(2783, "endtable_advent")
+--TheInventory:AddItemIDPairing(2784, "firepit_advent")
+--TheInventory:AddItemIDPairing(2785, "golden_farmhoe_advent")
+--TheInventory:AddItemIDPairing(2786, "goldenaxe_advent")
+--TheInventory:AddItemIDPairing(2787, "goldenpickaxe_advent")
+--TheInventory:AddItemIDPairing(2788, "goldenpitchfork_advent")
+--TheInventory:AddItemIDPairing(2789, "goldenshovel_advent")
+--TheInventory:AddItemIDPairing(2790, "icebox_advent")
+--TheInventory:AddItemIDPairing(2791, "minisign_advent")
+--TheInventory:AddItemIDPairing(2792, "pighouse_advent")
+--TheInventory:AddItemIDPairing(2793, "pottedfern_advent")
+--TheInventory:AddItemIDPairing(2794, "record_advent")
+--TheInventory:AddItemIDPairing(2795, "saddle_race_advent")
+--TheInventory:AddItemIDPairing(2796, "saddle_war_advent")
+--TheInventory:AddItemIDPairing(2797, "torch_advent")
+--TheInventory:AddItemIDPairing(2798, "walrushat_advent")
+--TheInventory:AddItemIDPairing(2799, "winterhat_advent")
 
 if TheInventory.AddFreeItemForEveryone == nil then
-    TheInventory:ValidateWithSignature( "8a3538c5d88bbf3a50e67c8179f36f706ac90df4ac2f5debe00e6de1082f84b60eb1481dd874a3a977d848264e0d46a76ec8e32f3ea5bc68036116b7566c7607478552d59768db6d628e26d1472f82b7506c928258632abaa6a85b7093c5f3c20285df275d4bf47c9a366f0f2d940510389f05806b9b3eeaaeb240d1b21f4227b098e121fd40f4389c2a542712d0eb27c11f63692cd542971e50d3ea50e4de3271c49990a5321373a03cc0451b16b09a92d49ce0954e70efb9aaafb128c2c2a042c720ae363ff7ee69d7f4b956a04ddc978a7c80009463b411e560d2aa48bd8769513d31a5d00d18babaf03913539951bcad8401e5d74137b7109b3b4e12c078a4f804a9e6aa56fc16d37634ab04b532b62955624a966dacf7d82d1827a05a96d78ae67f578b980d59be3f41806e5581fe41ba5fc78717a8ceb5879a775c5b9e8ce54c2c1a39a1308565399b4fbf81c95511311744029bb41c4baa23440fbfb5d1ec52c1fd19105ba69f975f41648588e01b15d6d7fada2ddc1c32f17b5f1d60d3a3e7d08bc268d7378f96ba00bf506ebaffbb4e31cf0920cbd5128c1c51488e1122ac3fab9c7b948825723768f25ef6c3bfb91890ec1f3af03e0697f9bc686d2c911bd3d47e949fd3fed39a240cadb9c18c3e40d2ff7a6c6e261fe0da023707d830eeba113f59e2d992ade92f96197ea7c70120ad26fcdbe196686dad74f5c6" )
+    TheInventory:ValidateWithSignature( "67cc1cb470121314a4913761b57bf04a29e74481d572f25b91eacf8b2f1f89fd232a07dac2c200e811389737a076853cad0136cb4a72b373c51488d731a3cef2de92d9d6f86b82ab0a699dcd9326e7408a8897542a0936d5c933d65619449ff6306afdd60d50d4b520db4cd56b1626c47ffa1e945e21fb64d1e857c546a49ec5c9c2c1e6f264b238c65994071d1e30994b35cdf609c344a9ceb74e724f0cf85840595643a555099027c936a6868e53156a38ade0521ca948f62b050e4340fe7681305347a6fed79ae42bae1fab0dcd499322c5aa7a379656a2199350b7c8b25d8fcaded4661c50bc1992bdd9c5d67e5fa8d9f8ae39cc2d277d4373fd1a2dd2c3d9d36071f5d93c51aeced715959db5e95ea79865a6b73dac3a4eae94593a036549872e60e7f02415b09913d58453aa3da4ab0b1b691f2f5e153e31d1ba60bb831f60e62a35d4b320c9ffa3c31475a061eed6e0d68b237eee51b162b77f6b7e32f00d634342bcaa9439b6197fe8810831a1c145d6616e7eb7236d87ef27438565d5df3ba3deabd1954cb269c96b54f117a543142ae0fb906556c0d766702654dfebb1b2cf3d854a850804134339697e07d13316ddec3ac046712bf357c460d6135fe935eaee8289fb43ab76e004663867d2a013a692d9ab6e055aa3f3d17a15f72ba9dc93b743c578cbe29efd2501a8bf33987965b6d0a19347cca9107af55cd9" )
 else -- Temporary protection guard for platforms missing the engine change 2.
 
 -- These are free items for everyone and are not networked.
@@ -9983,7 +10050,7 @@ TheInventory:AddFreeItemForEveryone("meatrack_hermit_multi_yule") -- 176
 TheInventory:AddFreeItemForEveryone("meatrack_hermit_yule") -- 176
 TheInventory:AddFreeItemForEveryone("hermit_chair_rocking_yule") -- 176
 
-TheInventory:ValidateWithSignature( "2f0aaebc94e263a075702bba523f69063b7c8d2425fa53d1836dc478967523f7b5bc33734188067dd88ce27a344403c70cef3573591dffd16005b07d99b6e7e26f402e57fe55b2d97d4a32cf5fef74d29b9c3c69824a7c459207f45ead6d22ea4c46925473149fc7baab2aff9ee62024fa779bd35da549be97993db73e371f6f70e1745500b7a3cac3d7531fb8f02cd172a1e9723b07ad2c1472d2556ad624e242a044876379e011894909377cb4f296e0cfd1d92623d5a010b2f28b7e7309a12bc239598925407312b38628485fa0aa0b9301f23eb9677b9d00e71d2bab1d61b62ace502521c7289fedc6a1a0bdcd98c48442b44b0da0a09bccc11f4a4a3928973c52e074dea8a15b39ba4694390c54cea10a901e917eed4f7974866f64159c29a1a3c83f8511320490c10b81959a546bd9e40f38b822765ff3a1be241e251bb49e37f52c3e42f8460212d2b979133683d8aa20fa0b0f698d3429e9d2ff53ef4a21111e098c72475d5feeac836068b3db5c4d35a802163b5e179f93bfbad9f9d7246dd00dec464e2754cb5747df9679d8fd9fd880e12914d08d3f9287ad291f108207903f00e96929f61ee69f848466b9f220dd61823cefa9ff98bc02a2eb884bcafb5b5aa45c082f06c91af9adf51a5630bb18e88c71247ae614aec5913657d4c064f025865ed6c5fe270df05c37e7a3af4c8bdedee5775e953a8ba2138b4f" )
+TheInventory:ValidateWithSignature( "3c2516360b92c9e2dcc352e73e5188f11b328ad7de947f0fea76ff05a27f94192edd6865daad2335ca623c87bec20f2d0399b12446aee532e1b94932d07fc2831a40270aef898042b0d5eb918afdb656714090c79f94b6d7a696d259ed844c17b3f1ec4c1f09a5bc4b7035e4b09de2e17b3a0a1875f7a9af9d75f39b5af360cea4b4c1be6b8e27bbaca9b0b78f64a51a36c25388f7eed6e4b7910667f6d11f14b930e69b90cfb34f814f2f6a5a19c4e1b90cf83a0d29fe3d793708a403d77cdadc1e5f60d8299c241cb139765f0aedd58b92479e9a0a864dbea7f441a19cd3a3300cdde6360d29f72ab52c1ae2adfae093e9d9bfc126cdcf6eb977f54dbe7b400f5ca0ef09b700ff2f7820af4c05f57579a32e6cc01c518e798d23fff66ca0f0ed1448ff42fb47207ab6fd24ac6789fda6fc55732b5235a19682d4e4729af2a49ac011f0939d1237b44c44b20030907ff4ef632e16ef4e4e8de47773ba0db8a978df2dc89243a05458ad400794c52b428e08908325644de32f8aef3c062a4c77f9d0b85e94996b331f4f103edb0226e2a2391c2407a0f43b06b83cc01e111d744508f19e9cf1b7ce172fe0134ff343f65cadf2221eea2c3b1def2302f5794aaeec289c6a9b3d1d94ff4ba8add2c27a05b6ce7e7882381f3f65a490c1a0d650479e07934b2b4a25dad843f8c51a686a3b3a29f8cae2c310d768c13ee203456e29" )
 
 end -- Temporary protection guard for platforms missing the engine change 2.
 
