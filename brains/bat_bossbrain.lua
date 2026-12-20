@@ -7,6 +7,7 @@ local MAX_CHASE_TIME = 60
 local MAX_CHASE_DIST = 40
 local SEE_FOOD_DIST = 30
 local MAX_WANDER_DIST_FROM_CLONE = 8
+local MAX_WANDER_DIST = 40
 
 local BatBossBrain = Class(Brain, function(self, inst)
 	Brain._ctor(self, inst)
@@ -139,6 +140,10 @@ local function GetCloneWanderHome(inst)
 	return clone and clone:GetPosition()
 end
 
+local function GetWanderPos(inst)
+    return inst.components.knownlocations:GetLocation("home")
+end
+
 function BatBossBrain:OnStart()
 	local root = self.inst:HasTag("shadowthrall") and
 		--bat_boss_shadow brain
@@ -208,11 +213,15 @@ function BatBossBrain:OnStart()
 					IfNode(function() return IsTrackedAcidBat(self.inst) end, "Is tracked acid bat",
 						MinPeriod(self.inst, TUNING.BAT_ESCAPE_TIME, false,
 							DoAction(self.inst, GoHomeAction))),
-					Wander(self.inst),
+					Wander(self.inst, GetWanderPos, MAX_WANDER_DIST),
 				}, 0.25)),
 		}, 0.25)
 
 	self.bt = BT(self.inst, root)
+end
+
+function BatBossBrain:OnInitializationComplete()
+    self.inst.components.knownlocations:RememberLocation("home", self.inst:GetPosition(), true)
 end
 
 return BatBossBrain
